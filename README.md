@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/sunsea-tech-logo-glow.gif" alt="Sunsea Tech glowing logo" width="720" />
+  <img src="assets/Glipster-Tech-logo-glow.gif" alt="Sunsea Tech glowing logo" width="720" />
 
-  <h1>Sunsea Tech</h1>
+  <h1>Glipster Tech</h1>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=FFD166&center=true&vCenter=true&width=800&lines=Honesty+in+pricing.;Innovation+in+building.;Trust+in+delivery." alt="Honesty in pricing. Innovation in building. Trust in delivery." />
 
@@ -10,7 +10,7 @@
 
 ---
 
-## About Sunsea Tech
+## About GLIPSTER TECH
 
 We build custom digital solutions for businesses. Great software should fit the way you work—not force you to fit someone else’s product.
 
@@ -47,8 +47,6 @@ We focus on clear communication, thoughtful engineering, and dependable delivery
        alt="Watch the animated Sunsea Tech demo preview"
        width="720" />
 </a>
-
-[▶ Watch the demo video](assets/sunsea-tech-demo.mp4)
 
 ## Let’s Build Together
 
